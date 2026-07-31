@@ -1,6 +1,6 @@
-let nome = "Jurandilson"
-let idade = 56
-let solteiro = false
-let aleatoria
+let nome5 = "Jurandilson"
+let idade5 = 56
+let solteiro5 = false
+let aleatoria5
 
-console.log("nome: "+ typeof nome + " idade " + typeof idade + " solteiro " + typeof solteiro + " aleatória " + typeof aleatoria)
+console.log("nome: "+ typeof nome5 + ", idade: " + typeof idade5 + ", solteiro: " + typeof solteiro5 + ", aleatória: " + typeof aleatoria5)

@@ -1,6 +1,6 @@
-let a = 10
-let b = 5
-let c = 2
-let total = a + b + c
+let a2 = 10
+let b2 = 5
+let c2 = 2
+let total2 = a2 + b2 + c2
 
-console.log(total)
+console.log(total2)
